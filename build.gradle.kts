@@ -2,7 +2,7 @@ plugins {
   val kotlinVersion = "2.3.10"
   kotlin("jvm") version kotlinVersion
   id("org.jetbrains.kotlin.plugin.compose") version kotlinVersion
-  id("org.jetbrains.compose") version "1.12.2"
+  id("org.jetbrains.compose") version "1.13.0"
 }
 
 group = "com.hoc.kotlin_playground"
